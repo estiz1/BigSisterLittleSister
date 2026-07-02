@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="ViewModel.BaseDB">
+    <Position X="26.75" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAYAAgAAAAAAAAgAqAABAAQAAhUAAAAAAAAAQAAQAAA=</HashCode>
+      <FileName>BaseDB.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ViewModel.CategoryDB">
+    <Position X="23.25" Y="14.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAAAAAAAAAAAAgAAAAAAAAgAAAAAAAAAAAAAAAAI=</HashCode>
+      <FileName>CategoryDB.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ViewModel.Group_ActivityDB">
+    <Position X="27.75" Y="14.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAgAAAAAAAAgAAEAAAAAAAAAAAAAI=</HashCode>
+      <FileName>Group_ActivityDB.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ViewModel.IdeaDB">
+    <Position X="34.5" Y="14.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAgAAAAgAAAgAAAAAAAAAAAAAAAAI=</HashCode>
+      <FileName>IdeaDB.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ViewModel.MatchDB">
+    <Position X="18.75" Y="14.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAAAAAAAgAAAAAAAAgAAAAAAAAAAAAAAAAI=</HashCode>
+      <FileName>MatchDB.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ViewModel.MyDB">
+    <Position X="37" Y="13.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAIABAAAAAAAAEAAAAAAAAAAgAAAAAAAAAAAAEQEA=</HashCode>
+      <FileName>MyDB.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ViewModel.PreferenceDB">
+    <Position X="30" Y="14.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAgAAAAAAAAgAAAEAAAAAAAAAAAAI=</HashCode>
+      <FileName>PreferenceDB.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ViewModel.SQLBuilder">
+    <Position X="38.75" Y="13.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAAAA=</HashCode>
+      <FileName>SQLBuilder.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ViewModel.SuggestionDB">
+    <Position X="21" Y="14.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAABAAAAAAAAAgAAAAAAAAgAAAAAAAAAAAAAAAAI=</HashCode>
+      <FileName>SuggestionDB.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ViewModel.User_PreferenceDB">
+    <Position X="25.5" Y="14.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAgAAAAAAAQgAAAAAAAAAAAAAAAAI=</HashCode>
+      <FileName>User_PreferenceDB.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ViewModel.UserBslsDB">
+    <Position X="32.25" Y="14.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAgAAAAAAAAgAAAQAAAAAAAAAAAAI=</HashCode>
+      <FileName>UserBslsDB.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="10" />
+</ClassDiagram>

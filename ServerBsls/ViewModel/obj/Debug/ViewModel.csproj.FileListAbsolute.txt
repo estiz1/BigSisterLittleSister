@@ -1,0 +1,90 @@
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\ViewModel\bin\Debug\ViewModel.dll
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\ViewModel\bin\Debug\ViewModel.pdb
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\ViewModel\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\ViewModel\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.Up2Date
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\ViewModel\obj\Debug\ViewModel.dll
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\ViewModel\obj\Debug\ViewModel.pdb
+E:\BigSisterLittleSisterProject\ServerBsls\ViewModel\bin\Debug\ViewModel.dll
+E:\BigSisterLittleSisterProject\ServerBsls\ViewModel\bin\Debug\ViewModel.pdb
+E:\BigSisterLittleSisterProject\ServerBsls\ViewModel\bin\Debug\Model.dll
+E:\BigSisterLittleSisterProject\ServerBsls\ViewModel\bin\Debug\Model.pdb
+E:\BigSisterLittleSisterProject\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.AssemblyReference.cache
+E:\BigSisterLittleSisterProject\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.CoreCompileInputs.cache
+E:\BigSisterLittleSisterProject\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.Up2Date
+E:\BigSisterLittleSisterProject\ServerBsls\ViewModel\obj\Debug\ViewModel.dll
+E:\BigSisterLittleSisterProject\ServerBsls\ViewModel\obj\Debug\ViewModel.pdb
+E:\nava's project\ServerBsls\ViewModel\bin\Debug\ViewModel.dll
+E:\nava's project\ServerBsls\ViewModel\bin\Debug\ViewModel.pdb
+E:\nava's project\ServerBsls\ViewModel\bin\Debug\Model.dll
+E:\nava's project\ServerBsls\ViewModel\bin\Debug\Model.pdb
+E:\nava's project\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.AssemblyReference.cache
+E:\nava's project\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.CoreCompileInputs.cache
+E:\nava's project\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.Up2Date
+E:\nava's project\ServerBsls\ViewModel\obj\Debug\ViewModel.dll
+E:\nava's project\ServerBsls\ViewModel\obj\Debug\ViewModel.pdb
+C:\Users\User\Desktop\nava's project\ServerBsls\ViewModel\bin\Debug\ViewModel.dll
+C:\Users\User\Desktop\nava's project\ServerBsls\ViewModel\bin\Debug\ViewModel.pdb
+C:\Users\User\Desktop\nava's project\ServerBsls\ViewModel\bin\Debug\Model.dll
+C:\Users\User\Desktop\nava's project\ServerBsls\ViewModel\bin\Debug\Model.pdb
+C:\Users\User\Desktop\nava's project\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\nava's project\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\nava's project\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.Up2Date
+C:\Users\User\Desktop\nava's project\ServerBsls\ViewModel\obj\Debug\ViewModel.dll
+C:\Users\User\Desktop\nava's project\ServerBsls\ViewModel\obj\Debug\ViewModel.pdb
+E:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\bin\Debug\ViewModel.dll
+E:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\bin\Debug\ViewModel.pdb
+E:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\bin\Debug\Model.dll
+E:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\bin\Debug\Model.pdb
+E:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.AssemblyReference.cache
+E:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.CoreCompileInputs.cache
+E:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.Up2Date
+E:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\obj\Debug\ViewModel.dll
+E:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\obj\Debug\ViewModel.pdb
+D:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\bin\Debug\ViewModel.dll
+D:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\bin\Debug\ViewModel.pdb
+D:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\bin\Debug\Model.dll
+D:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\bin\Debug\Model.pdb
+D:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.AssemblyReference.cache
+D:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.CoreCompileInputs.cache
+D:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.Up2Date
+D:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\obj\Debug\ViewModel.dll
+D:\navas project after deleted bin obj23-04\ServerBsls\ViewModel\obj\Debug\ViewModel.pdb
+F:\נאוה\navas project 1705\ServerBsls\ViewModel\bin\Debug\ViewModel.dll
+F:\נאוה\navas project 1705\ServerBsls\ViewModel\bin\Debug\ViewModel.pdb
+F:\נאוה\navas project 1705\ServerBsls\ViewModel\bin\Debug\Model.dll
+F:\נאוה\navas project 1705\ServerBsls\ViewModel\bin\Debug\Model.pdb
+F:\נאוה\navas project 1705\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.AssemblyReference.cache
+F:\נאוה\navas project 1705\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.CoreCompileInputs.cache
+F:\נאוה\navas project 1705\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.Up2Date
+F:\נאוה\navas project 1705\ServerBsls\ViewModel\obj\Debug\ViewModel.dll
+F:\נאוה\navas project 1705\ServerBsls\ViewModel\obj\Debug\ViewModel.pdb
+G:\navas project 1705\ServerBsls\ViewModel\bin\Debug\ViewModel.dll
+G:\navas project 1705\ServerBsls\ViewModel\bin\Debug\ViewModel.pdb
+G:\navas project 1705\ServerBsls\ViewModel\bin\Debug\Model.dll
+G:\navas project 1705\ServerBsls\ViewModel\bin\Debug\Model.pdb
+G:\navas project 1705\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.AssemblyReference.cache
+G:\navas project 1705\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.CoreCompileInputs.cache
+G:\navas project 1705\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.Up2Date
+G:\navas project 1705\ServerBsls\ViewModel\obj\Debug\ViewModel.dll
+G:\navas project 1705\ServerBsls\ViewModel\obj\Debug\ViewModel.pdb
+G:\navas project 2005\ServerBsls\ViewModel\bin\Debug\ViewModel.dll
+G:\navas project 2005\ServerBsls\ViewModel\bin\Debug\ViewModel.pdb
+G:\navas project 2005\ServerBsls\ViewModel\bin\Debug\Model.dll
+G:\navas project 2005\ServerBsls\ViewModel\bin\Debug\Model.pdb
+G:\navas project 2005\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.AssemblyReference.cache
+G:\navas project 2005\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.CoreCompileInputs.cache
+G:\navas project 2005\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.Up2Date
+G:\navas project 2005\ServerBsls\ViewModel\obj\Debug\ViewModel.dll
+G:\navas project 2005\ServerBsls\ViewModel\obj\Debug\ViewModel.pdb
+F:\navas project 2005\ServerBsls\ViewModel\bin\Debug\ViewModel.dll
+F:\navas project 2005\ServerBsls\ViewModel\bin\Debug\ViewModel.pdb
+F:\navas project 2005\ServerBsls\ViewModel\bin\Debug\Model.dll
+F:\navas project 2005\ServerBsls\ViewModel\bin\Debug\Model.pdb
+F:\navas project 2005\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.AssemblyReference.cache
+F:\navas project 2005\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.CoreCompileInputs.cache
+F:\navas project 2005\ServerBsls\ViewModel\obj\Debug\ViewModel.csproj.Up2Date
+F:\navas project 2005\ServerBsls\ViewModel\obj\Debug\ViewModel.dll
+F:\navas project 2005\ServerBsls\ViewModel\obj\Debug\ViewModel.pdb

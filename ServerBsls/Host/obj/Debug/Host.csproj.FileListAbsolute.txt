@@ -1,0 +1,291 @@
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\Host.exe.config
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\Host.exe
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\Host.pdb
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\ViewModel.dll
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\ViewModel.pdb
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\Host\obj\Debug\Host.exe
+C:\Users\Owner\Desktop\BigSisterLittleSisterProject\ServerBsls\Host\obj\Debug\Host.pdb
+E:\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\Host.exe.config
+E:\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\Host.exe
+E:\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\Host.pdb
+E:\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+E:\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\Model.dll
+E:\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\ViewModel.dll
+E:\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+E:\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\Model.pdb
+E:\BigSisterLittleSisterProject\ServerBsls\Host\bin\Debug\ViewModel.pdb
+E:\BigSisterLittleSisterProject\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+E:\BigSisterLittleSisterProject\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+E:\BigSisterLittleSisterProject\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+E:\BigSisterLittleSisterProject\ServerBsls\Host\obj\Debug\Host.exe
+E:\BigSisterLittleSisterProject\ServerBsls\Host\obj\Debug\Host.pdb
+E:\nava's project\ServerBsls\Host\bin\Debug\Host.exe.config
+E:\nava's project\ServerBsls\Host\bin\Debug\Host.exe
+E:\nava's project\ServerBsls\Host\bin\Debug\Host.pdb
+E:\nava's project\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+E:\nava's project\ServerBsls\Host\bin\Debug\Model.dll
+E:\nava's project\ServerBsls\Host\bin\Debug\ViewModel.dll
+E:\nava's project\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+E:\nava's project\ServerBsls\Host\bin\Debug\Model.pdb
+E:\nava's project\ServerBsls\Host\bin\Debug\ViewModel.pdb
+E:\nava's project\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+E:\nava's project\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+E:\nava's project\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+E:\nava's project\ServerBsls\Host\obj\Debug\Host.exe
+E:\nava's project\ServerBsls\Host\obj\Debug\Host.pdb
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\bin\Debug\Host.exe.config
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\bin\Debug\Host.exe
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\bin\Debug\Host.pdb
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\bin\Debug\Model.dll
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\bin\Debug\ViewModel.dll
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\bin\Debug\Model.pdb
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\bin\Debug\ViewModel.pdb
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\obj\Debug\Host.exe.config
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\obj\Debug\Host.exe
+C:\Users\User\Desktop\nava's project\ServerBsls\Host\obj\Debug\Host.pdb
+C:\Users\Owner\Desktop\nava's project\ServerBsls\Host\bin\Debug\Host.exe.config
+C:\Users\Owner\Desktop\nava's project\ServerBsls\Host\bin\Debug\Host.exe
+C:\Users\Owner\Desktop\nava's project\ServerBsls\Host\bin\Debug\Host.pdb
+C:\Users\Owner\Desktop\nava's project\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+C:\Users\Owner\Desktop\nava's project\ServerBsls\Host\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\nava's project\ServerBsls\Host\bin\Debug\ViewModel.dll
+C:\Users\Owner\Desktop\nava's project\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+C:\Users\Owner\Desktop\nava's project\ServerBsls\Host\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\nava's project\ServerBsls\Host\bin\Debug\ViewModel.pdb
+C:\Users\Owner\Desktop\nava's project\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\nava's project\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\nava's project\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+C:\Users\Owner\Desktop\nava's project\ServerBsls\Host\obj\Debug\Host.exe
+C:\Users\Owner\Desktop\nava's project\ServerBsls\Host\obj\Debug\Host.pdb
+C:\Users\Owner\Desktop\navas project 1504 with good code and good itzuv\ServerBsls\Host\bin\Debug\Host.exe.config
+C:\Users\Owner\Desktop\navas project 1504 with good code and good itzuv\ServerBsls\Host\bin\Debug\Host.exe
+C:\Users\Owner\Desktop\navas project 1504 with good code and good itzuv\ServerBsls\Host\bin\Debug\Host.pdb
+C:\Users\Owner\Desktop\navas project 1504 with good code and good itzuv\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+C:\Users\Owner\Desktop\navas project 1504 with good code and good itzuv\ServerBsls\Host\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\navas project 1504 with good code and good itzuv\ServerBsls\Host\bin\Debug\ViewModel.dll
+C:\Users\Owner\Desktop\navas project 1504 with good code and good itzuv\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+C:\Users\Owner\Desktop\navas project 1504 with good code and good itzuv\ServerBsls\Host\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\navas project 1504 with good code and good itzuv\ServerBsls\Host\bin\Debug\ViewModel.pdb
+C:\Users\Owner\Desktop\navas project 1504 with good code and good itzuv\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\navas project 1504 with good code and good itzuv\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\navas project 1504 with good code and good itzuv\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+C:\Users\Owner\Desktop\navas project 1504 with good code and good itzuv\ServerBsls\Host\obj\Debug\Host.exe
+C:\Users\Owner\Desktop\navas project 1504 with good code and good itzuv\ServerBsls\Host\obj\Debug\Host.pdb
+E:\navas project after deleted bin obj\ServerBsls\Host\bin\Debug\Host.exe.config
+E:\navas project after deleted bin obj\ServerBsls\Host\bin\Debug\Host.exe
+E:\navas project after deleted bin obj\ServerBsls\Host\bin\Debug\Host.pdb
+E:\navas project after deleted bin obj\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+E:\navas project after deleted bin obj\ServerBsls\Host\bin\Debug\Model.dll
+E:\navas project after deleted bin obj\ServerBsls\Host\bin\Debug\ViewModel.dll
+E:\navas project after deleted bin obj\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+E:\navas project after deleted bin obj\ServerBsls\Host\bin\Debug\Model.pdb
+E:\navas project after deleted bin obj\ServerBsls\Host\bin\Debug\ViewModel.pdb
+E:\navas project after deleted bin obj\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+E:\navas project after deleted bin obj\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+E:\navas project after deleted bin obj\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+E:\navas project after deleted bin obj\ServerBsls\Host\obj\Debug\Host.exe
+E:\navas project after deleted bin obj\ServerBsls\Host\obj\Debug\Host.pdb
+C:\Users\Owner\Desktop\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Host.exe.config
+C:\Users\Owner\Desktop\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Host.exe
+C:\Users\Owner\Desktop\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Host.pdb
+C:\Users\Owner\Desktop\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+C:\Users\Owner\Desktop\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\ViewModel.dll
+C:\Users\Owner\Desktop\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+C:\Users\Owner\Desktop\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\ViewModel.pdb
+C:\Users\Owner\Desktop\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+C:\Users\Owner\Desktop\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.exe
+C:\Users\Owner\Desktop\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.pdb
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Host.exe.config
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Host.exe
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Host.pdb
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Model.dll
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\ViewModel.dll
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Model.pdb
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\ViewModel.pdb
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.exe
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.pdb
+E:\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.exe.config
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Host.exe.config
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Host.exe
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Host.pdb
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Model.dll
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\ViewModel.dll
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\Model.pdb
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\bin\Debug\ViewModel.pdb
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.exe
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.pdb
+D:\navas project after deleted bin obj23-04\ServerBsls\Host\obj\Debug\Host.exe.config
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\bin\Debug\Host.exe.config
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\bin\Debug\Host.exe
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\bin\Debug\Host.pdb
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\bin\Debug\Model.dll
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\bin\Debug\ViewModel.dll
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\bin\Debug\Model.pdb
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\bin\Debug\ViewModel.pdb
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\obj\Debug\Host.exe.config
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\obj\Debug\Host.exe
+C:\Users\User\Desktop\navas project after deleted bin obj13-05\ServerBsls\Host\obj\Debug\Host.pdb
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\bin\Debug\Host.exe.config
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\bin\Debug\Host.exe
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\bin\Debug\Host.pdb
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\bin\Debug\ViewModel.dll
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\bin\Debug\ViewModel.pdb
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\obj\Debug\Host.exe.config
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\obj\Debug\Host.exe
+C:\Users\Owner\Desktop\navas project 1405diskonkey\ServerBsls\Host\obj\Debug\Host.pdb
+D:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\Host.exe.config
+D:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\Host.exe
+D:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\Host.pdb
+D:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+D:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\Model.dll
+D:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\ViewModel.dll
+D:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+D:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\Model.pdb
+D:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\ViewModel.pdb
+D:\נאוה\navas project 1705\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+D:\נאוה\navas project 1705\ServerBsls\Host\obj\Debug\Host.exe.config
+D:\נאוה\navas project 1705\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+D:\נאוה\navas project 1705\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+D:\נאוה\navas project 1705\ServerBsls\Host\obj\Debug\Host.exe
+D:\נאוה\navas project 1705\ServerBsls\Host\obj\Debug\Host.pdb
+F:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\Host.exe.config
+F:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\Host.exe
+F:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\Host.pdb
+F:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+F:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\Model.dll
+F:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\ViewModel.dll
+F:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+F:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\Model.pdb
+F:\נאוה\navas project 1705\ServerBsls\Host\bin\Debug\ViewModel.pdb
+F:\נאוה\navas project 1705\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+F:\נאוה\navas project 1705\ServerBsls\Host\obj\Debug\Host.exe.config
+F:\נאוה\navas project 1705\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+F:\נאוה\navas project 1705\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+F:\נאוה\navas project 1705\ServerBsls\Host\obj\Debug\Host.exe
+F:\נאוה\navas project 1705\ServerBsls\Host\obj\Debug\Host.pdb
+G:\navas project 1705\ServerBsls\Host\bin\Debug\Host.exe.config
+G:\navas project 1705\ServerBsls\Host\bin\Debug\Host.exe
+G:\navas project 1705\ServerBsls\Host\bin\Debug\Host.pdb
+G:\navas project 1705\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+G:\navas project 1705\ServerBsls\Host\bin\Debug\Model.dll
+G:\navas project 1705\ServerBsls\Host\bin\Debug\ViewModel.dll
+G:\navas project 1705\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+G:\navas project 1705\ServerBsls\Host\bin\Debug\Model.pdb
+G:\navas project 1705\ServerBsls\Host\bin\Debug\ViewModel.pdb
+G:\navas project 1705\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+G:\navas project 1705\ServerBsls\Host\obj\Debug\Host.exe.config
+G:\navas project 1705\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+G:\navas project 1705\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+G:\navas project 1705\ServerBsls\Host\obj\Debug\Host.exe
+G:\navas project 1705\ServerBsls\Host\obj\Debug\Host.pdb
+D:\navas project 1805\ServerBsls\Host\bin\Debug\Host.exe.config
+D:\navas project 1805\ServerBsls\Host\bin\Debug\Host.exe
+D:\navas project 1805\ServerBsls\Host\bin\Debug\Host.pdb
+D:\navas project 1805\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+D:\navas project 1805\ServerBsls\Host\bin\Debug\Model.dll
+D:\navas project 1805\ServerBsls\Host\bin\Debug\ViewModel.dll
+D:\navas project 1805\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+D:\navas project 1805\ServerBsls\Host\bin\Debug\Model.pdb
+D:\navas project 1805\ServerBsls\Host\bin\Debug\ViewModel.pdb
+D:\navas project 1805\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+D:\navas project 1805\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+D:\navas project 1805\ServerBsls\Host\obj\Debug\Host.exe
+D:\navas project 1805\ServerBsls\Host\obj\Debug\Host.pdb
+D:\navas project 1805\ServerBsls\Host\obj\Debug\Host.csproj.CopyComplete
+G:\navas project 2005\ServerBsls\Host\bin\Debug\Host.exe.config
+G:\navas project 2005\ServerBsls\Host\bin\Debug\Host.exe
+G:\navas project 2005\ServerBsls\Host\bin\Debug\Host.pdb
+G:\navas project 2005\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+G:\navas project 2005\ServerBsls\Host\bin\Debug\Model.dll
+G:\navas project 2005\ServerBsls\Host\bin\Debug\ViewModel.dll
+G:\navas project 2005\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+G:\navas project 2005\ServerBsls\Host\bin\Debug\Model.pdb
+G:\navas project 2005\ServerBsls\Host\bin\Debug\ViewModel.pdb
+G:\navas project 2005\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+G:\navas project 2005\ServerBsls\Host\obj\Debug\Host.exe.config
+G:\navas project 2005\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+G:\navas project 2005\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+G:\navas project 2005\ServerBsls\Host\obj\Debug\Host.exe
+G:\navas project 2005\ServerBsls\Host\obj\Debug\Host.pdb
+F:\navas project 2005\ServerBsls\Host\bin\Debug\Host.exe.config
+F:\navas project 2005\ServerBsls\Host\bin\Debug\Host.exe
+F:\navas project 2005\ServerBsls\Host\bin\Debug\Host.pdb
+F:\navas project 2005\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+F:\navas project 2005\ServerBsls\Host\bin\Debug\Model.dll
+F:\navas project 2005\ServerBsls\Host\bin\Debug\ViewModel.dll
+F:\navas project 2005\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+F:\navas project 2005\ServerBsls\Host\bin\Debug\Model.pdb
+F:\navas project 2005\ServerBsls\Host\bin\Debug\ViewModel.pdb
+F:\navas project 2005\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+F:\navas project 2005\ServerBsls\Host\obj\Debug\Host.exe.config
+F:\navas project 2005\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+F:\navas project 2005\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+F:\navas project 2005\ServerBsls\Host\obj\Debug\Host.exe
+F:\navas project 2005\ServerBsls\Host\obj\Debug\Host.pdb
+E:\נאוה\nava project final\ServerBsls\Host\bin\Debug\Host.exe.config
+E:\נאוה\nava project final\ServerBsls\Host\bin\Debug\Host.exe
+E:\נאוה\nava project final\ServerBsls\Host\bin\Debug\Host.pdb
+E:\נאוה\nava project final\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+E:\נאוה\nava project final\ServerBsls\Host\bin\Debug\Model.dll
+E:\נאוה\nava project final\ServerBsls\Host\bin\Debug\ViewModel.dll
+E:\נאוה\nava project final\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+E:\נאוה\nava project final\ServerBsls\Host\bin\Debug\Model.pdb
+E:\נאוה\nava project final\ServerBsls\Host\bin\Debug\ViewModel.pdb
+E:\נאוה\nava project final\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+E:\נאוה\nava project final\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+E:\נאוה\nava project final\ServerBsls\Host\obj\Debug\Host.csproj.CopyComplete
+E:\נאוה\nava project final\ServerBsls\Host\obj\Debug\Host.exe
+E:\נאוה\nava project final\ServerBsls\Host\obj\Debug\Host.pdb
+D:\נאוה\nava project final\ServerBsls\Host\bin\Debug\Host.exe.config
+D:\נאוה\nava project final\ServerBsls\Host\bin\Debug\Host.exe
+D:\נאוה\nava project final\ServerBsls\Host\bin\Debug\Host.pdb
+D:\נאוה\nava project final\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.dll
+D:\נאוה\nava project final\ServerBsls\Host\bin\Debug\Model.dll
+D:\נאוה\nava project final\ServerBsls\Host\bin\Debug\ViewModel.dll
+D:\נאוה\nava project final\ServerBsls\Host\bin\Debug\WcfServiceLibrary1.pdb
+D:\נאוה\nava project final\ServerBsls\Host\bin\Debug\Model.pdb
+D:\נאוה\nava project final\ServerBsls\Host\bin\Debug\ViewModel.pdb
+D:\נאוה\nava project final\ServerBsls\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+D:\נאוה\nava project final\ServerBsls\Host\obj\Debug\Host.exe.config
+D:\נאוה\nava project final\ServerBsls\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+D:\נאוה\nava project final\ServerBsls\Host\obj\Debug\Host.csproj.Up2Date
+D:\נאוה\nava project final\ServerBsls\Host\obj\Debug\Host.exe
+D:\נאוה\nava project final\ServerBsls\Host\obj\Debug\Host.pdb
